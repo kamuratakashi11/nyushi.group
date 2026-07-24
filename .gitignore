@@ -1,0 +1,17 @@
+# Credentials - NEVER commit these
+*.serviceAccountKey.json
+service-account*.json
+firebase-key*.json
+*credentials*.json
+.env
+
+# Local Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Phase 0 downloaded samples and generated reports
+# (may contain copyrighted exam PDFs / raw bucket listings - keep local only)
+phase0/output/
+phase0/samples/
